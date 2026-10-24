@@ -211,7 +211,7 @@ football1        (Access_Review.xlsx)
 
 After opening the spreadsheet with the recovered password, I found a detailed access review document containing usernames, job titles, group memberships, and sensitive notes. Most critically, it included plaintext passwords for several service accounts, as well as a note indicating that the account for `todd.wolfe`, a leaver, had been reset to `NightT1meP1dg3on14` before being deleted.
 
-![](1.png)
+![](HTB-machines/Medium/Windows/Voleur/1.png)
 
 ### ***Phase 5: Active Directory Enumeration with BloodHound***
 
@@ -223,11 +223,11 @@ $ bloodhound-python -d voleur.htb -c all -u ryan.naylor -p HollowOct31Nyt -ns 10
 
 After importing the data into the BloodHound GUI and analyzing the attack paths, I discovered that the service account `svc_ldap`, whose plaintext password `M1XyC9pW7qT5Vn` was present in the spreadsheet, had the ability to perform a Kerberoasting attack against `svc_winrm`.
 
-![](2.png)
+![](HTB-machines/Medium/Windows/Voleur/2.png)
 
 Additionally, `svc_winrm`, as the name suggests, was a member of the `Remote Management Users` group, meaning that compromising it would grant direct WinRM access to the machine.
 
-![](3.png)
+![](HTB-machines/Medium/Windows/Voleur/3.png)
 
 ### ***Phase 6: Kerberoasting svc_winrm***
 
@@ -337,7 +337,7 @@ However, `svc_winrm` lacked the permissions to access any of them. I needed to e
 
 Returning to the BloodHound analysis, I discovered that `svc_ldap` was a member of a group called `Restore_Users`, a naming convention that strongly suggested this group held privileges to restore deleted Active Directory objects:
 
-![](4.png)
+![](HTB-machines/Medium/Windows/Voleur/4.png)
 
 To avoid overwriting the existing `svc_winrm` ticket in the default cache (which would have terminated the active WinRM session), I generated a new TGT for `svc_ldap` and saved it to a separate cache file:
 
@@ -374,7 +374,7 @@ $ bloodhound-python -d voleur.htb -c all -u ryan.naylor -p HollowOct31Nyt -ns 10
 
 The updated BloodHound data shown that `todd.wolfe` was a member of `Second-Line Support Technicians`:
 
-![](5.png)
+![](HTB-machines/Medium/Windows/Voleur/5.png)
 
 ### ***Phase 3: Lateral Movement to todd.wolfe via RunasCs***
 
@@ -534,7 +534,7 @@ Unknown     : qT3V9pLXyN7W4m
 
 Checking BloodHound, I confirmed that `jeremy.combs` belonged to the `Third-Line Support` group, suggesting access to the `Third-Line Support` directory inside `C:\IT`. The spreadsheet had also noted that jeremy.combs had access to a Software folder:
 
-![](6.png)
+![](HTB-machines/Medium/Windows/Voleur/6.png)
 
 Using the same `RunasCs` approach as before, I obtained a reverse shell as `jeremy.combs` from within the `svc_winrm` WinRM session:
 
