@@ -27,7 +27,7 @@ Each writeup follows a standard structure:
 | Difficulty | Linux | Windows | Total |
 |------------|-------|---------|-------|
 | Easy       | 2    | 2      | 4    |
-| Medium     | 1     | 4       | 5    |
+| Medium     | 1     | 5       | 6    |
 | Hard       | 0     | 0       | 0     |
 
 *Updated: October 2025*
@@ -42,4 +42,4 @@ Each writeup follows a standard structure:
 ---
 
 *Author: [@0xYus3r](https://github.com/0xYus3r)*  
-*Last Updated: October 2025*  
+*Last Updated: October 2026*  
