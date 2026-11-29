@@ -1,4 +1,3 @@
-
 ## 📝 Personal Notes
 
 This repository is maintained as part of my personal learning journey in cybersecurity. Each writeup represents a challenge overcome and an opportunity for professional growth.
@@ -22,9 +21,11 @@ Each writeup follows a standard structure:
 5. **Post-Exploitation**: Post-compromise analysis
 6. **Flag Capture**: Capturing User and Root flags
 
-⚠️ Note on Active Machines
+## ⚠️ Note on Active Machines
 
-> Writeups for active Hack The Box machines will not be published until the respective machine is retired. This policy is in place to respect the Hack The Box community guidelines and to preserve the learning experience for other players. Once a machine is retired and its official writeup is released by Hack The Box, the corresponding writeup in this repository will be made available.
+> **Writeups for active Hack The Box machines will not be published until the respective machine is retired.**
+>
+> This policy is in place to respect the Hack The Box community guidelines and to preserve the learning experience for other players. Once a machine is retired and its official writeup is released by Hack The Box, the corresponding writeup in this repository will be made available.
 
 ## 📊 Statistics
 
@@ -41,9 +42,8 @@ Each writeup follows a standard structure:
 > **This repository is for educational and learning purposes only.**
 >
 > The information contained herein must be used **only** in authorized environments and in compliance with local and international laws. The author assumes no responsibility for any improper or illegal use of the information documented here.
->
 
 ---
 
 *Author: [@0xYus3r](https://github.com/0xYus3r)*  
-*Last Updated: October 2026*  
+*Last Updated: October 2026*
