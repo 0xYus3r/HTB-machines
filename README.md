@@ -24,7 +24,7 @@ Each writeup follows a standard structure:
 
 ⚠️ Note on Active Machines
 
-Writeups for active Hack The Box machines will not be published until the respective machine is retired. This policy is in place to respect the Hack The Box community guidelines and to preserve the learning experience for other players. Once a machine is retired and its official writeup is released by Hack The Box, the corresponding writeup in this repository will be made available.
+> Writeups for active Hack The Box machines will not be published until the respective machine is retired. This policy is in place to respect the Hack The Box community guidelines and to preserve the learning experience for other players. Once a machine is retired and its official writeup is released by Hack The Box, the corresponding writeup in this repository will be made available.
 
 ## 📊 Statistics
 
