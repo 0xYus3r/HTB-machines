@@ -139,17 +139,17 @@ $ mkdir mount && sudo mount -t nfs -o nolock 10.129.5.5:/srv/nfs/onboarding ~/HT
 
 Inside this directory there was a file named `New_Employee_Access.pdf`, which contained the credentials `kevin:Enigma2024!` for a vhost exposing the web interface of the mail service. 
 
-![](Easy/Linux/Retired/Enigma/1.png)
+![](1.png)
 
 Logging into the mailbox with these credentials, I was able to read an email sent by the user Sarah.
 
-![](Easy/Linux/Retired/Enigma/2.png)
+![](2.png)
 
 With the credentials `sarah:Enigma2024!` I accessed Sarah's mailbox, which contained an email with the credentials `admin:Ne3s4rtars78s` to access the OpenSTAManager dashboard exposed on the subdomain `support_001.enigma.htb`.
 
-![](Easy/Linux/Retired/Enigma/3.png)
+![](3.png)
 
-![](Easy/Linux/Retired/Enigma/4.png)
+![](4.png)
 
 ### ***Phase 2: Authenticated RCE via OpenSTAManager (CVE-2025-69212)***
 
@@ -412,7 +412,7 @@ I then established the connection to the Chisel server and exposed the internal 
 $ ./chisel client 10.129.5.78:1234 3333:127.0.0.1:1337
 ```
 
-![](Easy/Linux/Retired/Enigma/5.png)
+![](5.png)
 
 ##### ***Phase 2: Exploiting CVE-2026-30225 for root***
 
